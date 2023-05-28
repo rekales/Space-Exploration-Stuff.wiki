@@ -6,7 +6,7 @@ feat02: matter stream pipes
 feat03: ultraheated furnace  
 feat04: anti asteroid ammo  
 feat05: alt condenser layout  
-feat06: cannonable nuclear fuel
+feat06: cannonable nuclear fuel  
 feat07: renewable naquitite  
 feat08: vita elevator cables  
 feat09: pyroflux 500c steam recipe  
