@@ -18,3 +18,4 @@ feat14: recolor medpacks
 feat15: core miner speed setting  
 feat16: biter meteor warning system  
 feat17: space train stop  
+feat18: deep space belt uncoloring  
